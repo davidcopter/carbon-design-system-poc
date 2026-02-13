@@ -1,0 +1,105 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+export const BorderRadiusNone = "0";
+export const BorderRadiusSm = "0.125rem";
+export const BorderRadiusBase = "0.25rem";
+export const BorderRadiusMd = "0.375rem";
+export const BorderRadiusLg = "0.5rem";
+export const BorderRadiusXl = "0.75rem";
+export const BorderRadius2xl = "1rem";
+export const BorderRadiusFull = "9999px";
+export const BorderWidth0 = "0";
+export const BorderWidth1 = "1px";
+export const BorderWidth2 = "2px";
+export const BorderWidth3 = "3px";
+export const BorderWidth4 = "4px";
+export const ColorBlue10 = "#eff6ff";
+export const ColorBlue20 = "#d0e2ff";
+export const ColorBlue30 = "#a6c8ff";
+export const ColorBlue40 = "#78a9ff";
+export const ColorBlue50 = "#4589ff";
+export const ColorBlue60 = "#0f62fe";
+export const ColorBlue70 = "#0353e9";
+export const ColorGray10 = "#f4f4f4";
+export const ColorGray20 = "#e0e0e0";
+export const ColorGray30 = "#c6c6c6";
+export const ColorGray40 = "#8d8d8d";
+export const ColorGray50 = "#6f6f6f";
+export const ColorGray60 = "#525252";
+export const ColorGray70 = "#393939";
+export const ColorGray80 = "#262626";
+export const ColorGray90 = "#161616";
+export const ColorGray100 = "#0f0f0f";
+export const ColorGreen10 = "#defbe6";
+export const ColorGreen60 = "#24a148";
+export const ColorGreen70 = "#198038";
+export const ColorRed10 = "#ffd7d9";
+export const ColorRed60 = "#da1e28";
+export const ColorRed70 = "#a2191f";
+export const ColorWhite0 = "#ffffff";
+export const ColorBlack0 = "#000000";
+export const ColorBlack100 = "#161616";
+export const ColorSemanticPrimary = "#0f62fe";
+export const ColorSemanticTextPrimary = "#161616";
+export const ColorSemanticTextSecondary = "#525252";
+export const ColorSemanticBorderDefault = "#8d8d8d";
+export const ColorSemanticBorderStrong = "#161616";
+export const ColorSemanticBackgroundDefault = "#ffffff";
+export const ColorSemanticBackgroundAlt = "#f4f4f4";
+export const ColorSemanticSuccess = "#24a148";
+export const ColorSemanticDanger = "#da1e28";
+export const ColorSemanticWarning = "#f1c21b";
+export const FontFamilySans =
+  '"IBM Plex Sans", "Helvetica Neue", Arial, sans-serif';
+export const FontFamilyMono = '"IBM Plex Mono", "Roboto Mono", monospace';
+export const FontSizeXs = "0.75rem";
+export const FontSizeSm = "0.875rem";
+export const FontSizeBase = "1rem";
+export const FontSizeLg = "1.125rem";
+export const FontSizeXl = "1.25rem";
+export const FontSize2xl = "1.5rem";
+export const FontSize3xl = "1.75rem";
+export const FontSize4xl = "2rem";
+export const FontSize5xl = "2.625rem";
+export const FontWeightLight = "300";
+export const FontWeightNormal = "400";
+export const FontWeightMedium = "500";
+export const FontWeightSemibold = "600";
+export const FontWeightBold = "700";
+export const LineHeightTight = "1.25";
+export const LineHeightNormal = "1.5";
+export const LineHeightRelaxed = "1.75";
+export const Spacing0 = "0";
+export const Spacing1 = "0.25rem";
+export const Spacing2 = "0.5rem";
+export const Spacing3 = "0.75rem";
+export const Spacing4 = "1rem";
+export const Spacing5 = "1.25rem";
+export const Spacing6 = "1.5rem";
+export const Spacing7 = "1.75rem";
+export const Spacing8 = "2rem";
+export const Spacing9 = "2.25rem";
+export const Spacing10 = "2.5rem";
+export const Spacing12 = "3rem";
+export const Spacing16 = "4rem";
+export const Spacing20 = "5rem";
+export const Spacing24 = "6rem";
+export const SpacingPx = "1px";
+export const Spacing05 = "0.125rem";
+export const ShadowSm = "0 1px 2px 0 rgba(0,0,0,0.05)";
+export const ShadowBase =
+  "0 1px 3px 0 rgba(0,0,0,0.1), 0 1px 2px 0 rgba(0,0,0,0.06)";
+export const ShadowMd =
+  "0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06)";
+export const ShadowLg =
+  "0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05)";
+export const ShadowXl =
+  "0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04)";
+export const ShadowNone = "none";
+export const Shadow2xl = "0 25px 50px -12px rgba(0,0,0,0.25)";
+export const ShadowInner = "inset 0 2px 4px 0 rgba(0,0,0,0.06)";
+export const LetterSpacingTight = "-0.01em";
+export const LetterSpacingNormal = "0";
+export const LetterSpacingWide = "0.025em";

@@ -1,0 +1,30 @@
+{
+  "name": "@company/design-tokens",
+  "version": "1.0.0",
+  "description": "Design tokens from IBM Carbon Design System, converted to multiple formats",
+  "main": "build/js/index.js",
+  "scripts": {
+    "build": "npm run build:tokens && npm run build:tailwind",
+    "build:tokens": "style-dictionary build --config config/style-dictionary.js",
+    "build:tailwind": "node scripts/generate-tailwind.js",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [
+    "design-tokens",
+    "carbon-design-system",
+    "tailwindcss",
+    "style-dictionary"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@carbon/colors": "^11.47.0",
+    "@carbon/themes": "^11.68.0",
+    "@carbon/type": "^11.54.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "style-dictionary": "^5.3.0"
+  }
+}
