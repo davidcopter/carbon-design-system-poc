@@ -5,3 +5,8 @@ build
 *.log
 .env
 coverage
+1000+created*
+1000+created*
+*.pid
+*.seed
+*.pid.lock
